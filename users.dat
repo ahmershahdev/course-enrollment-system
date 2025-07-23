@@ -1,0 +1,3 @@
+Type,Username,Password,Email,FirstName,LastName,StudentId,Major,YearLevel,Department
+Student,ahmer,1ad59313d2e69f4d4884c299edb27f0be4c358e73346182bce295d002bd98d6f,Shah,ahmarshah@gmail.com,Ahmer,S978389,Undeclared,1,
+Admin,admin,240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9,admin@system.com,System,Administrator,,,,IT

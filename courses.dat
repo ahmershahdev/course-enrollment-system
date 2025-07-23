@@ -1,0 +1,4 @@
+Id,Name,Description,Major,Level,Credits,MaxEnrollment,CurrentEnrollment,Instructor
+C1002,ENG 101,English Composition,ENGL,101,3,35,0,Prof. Williams
+C1001,CS 101,Introduction to Programming,COMP,101,4,25,0,Dr. Johnson
+C1000,Math 101,Introduction to Calculus,MATH,101,3,30,0,Dr. Smith
