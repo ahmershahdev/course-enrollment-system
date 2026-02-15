@@ -2,7 +2,7 @@
 
 <div align="center">
 
-![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=java)
+![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=java) 
 ![Maven](https://img.shields.io/badge/Maven-3.8+-blue?style=for-the-badge&logo=apache-maven)
 [![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
 ![Version](https://img.shields.io/badge/Version-1.0-purple?style=for-the-badge)
@@ -164,4 +164,5 @@ Project Link: [https://github.com/ahmershahdev/course-enrollment-system](https:/
 
 <div align="center">
 Made with ❤️ by <a href="https://github.com/ahmershahdev">Syed Ahmer Shah</a>
+
 </div> 
